@@ -1,0 +1,10 @@
+<div class="mb-3 d-flex justify-content-between align-items-center">
+  <button (click)="addTrip()" class="btn btn-info text-white fw-semibold">+ Add Trip</button>
+  <span class="text-muted small" *ngIf="message">{{ message }}</span>
+</div>
+
+<div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col" *ngFor="let trip of trips">
+    <app-trip-card [trip]="trip" (tripDeleted)="onTripDeleted($event)"></app-trip-card>
+  </div>
+</div>
