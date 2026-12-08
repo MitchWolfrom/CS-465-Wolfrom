@@ -62,6 +62,7 @@ process.on('SIGTERM', () => {
 // Make initial connection to DB
 connect();
 
-// Import Mongoose schema
+// Bring in the Mongoose schema
 require('./travlr');
+require('./user');
 module.exports = mongoose;
